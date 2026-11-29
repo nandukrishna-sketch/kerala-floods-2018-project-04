@@ -1,18 +1,13 @@
-
 import subprocess
 import sys
 from pathlib import Path
 
 
-# Project folder
 BASE_DIR = Path(__file__).resolve().parent
-
-# Python executable from the active environment
 PYTHON = sys.executable
 
 
 def run_stage(stage_name, script_path):
-
     print("\n" + "=" * 50)
     print(stage_name)
     print("=" * 50)
@@ -37,7 +32,6 @@ def run_stage(stage_name, script_path):
 
 
 def main():
-
     print("\nKERALA FLOODS 2018")
     print("COMPLETE PROJECT PIPELINE")
 
@@ -52,12 +46,11 @@ def main():
         ),
         (
             "STAGE 3: DATA VISUALIZATION",
-            "src/visualization/visualize_data.py"
+            "src/visualization/visualization_1.py"
         )
     ]
 
     for stage_name, script_path in stages:
-
         success = run_stage(stage_name, script_path)
 
         if not success:
