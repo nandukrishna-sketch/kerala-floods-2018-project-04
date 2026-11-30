@@ -110,13 +110,13 @@ def plot_kerala_map():
     map_df["lat"] = map_df["district"].map(lambda d: coords[d][0])
     map_df["lon"] = map_df["district"].map(lambda d: coords[d][1])
 
-    fig = px.scatter_mapbox(
+    fig = px.scatter_map(
         map_df, lat="lat", lon="lon",
         size="actual_rainfall_in_mm", color="fatalities",
         hover_name="district",
         hover_data=["actual_rainfall_in_mm", "fatalities", "no_of_landslides"],
         color_continuous_scale="Reds", size_max=30, zoom=6.3,
-        mapbox_style="open-street-map",
+        map_style="open-street-map",
         title="Kerala Floods 2018: Rainfall (Bubble Size) & Fatalities (Color)"
     )
     fig.write_html(OUT / "6_kerala_interactive_map.html")
