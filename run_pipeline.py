@@ -3,11 +3,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-
-# Project folder
 BASE_DIR = Path(__file__).resolve().parent
-
-# Python executable from the active environment
 PYTHON = sys.executable
 
 
@@ -52,7 +48,7 @@ def main():
         ),
         (
             "STAGE 3: DATA VISUALIZATION",
-            "src/visualization/visualize_data.py"
+            "src/visualization/visualization_1.py"
         )
     ]
 
